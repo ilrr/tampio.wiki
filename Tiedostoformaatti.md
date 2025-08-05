@@ -1,4 +1,4 @@
-Alla on kuvattu Tampion tilinpitolausekkeet pääpiirteissään. Hieman tarkempi katsaus kieliopin perusteisiin [täällä](../Yleistä-tampion-kieliopista).
+Alla on kuvattu Tampion tilinpitolausekkeet pääpiirteissään. Hieman tarkempi katsaus kieliopin perusteisiin [täällä](./Yleistä-tampion-kieliopista).
 
 ## Tilikartta
 
