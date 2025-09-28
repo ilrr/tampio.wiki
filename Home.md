@@ -1,1 +1,5 @@
-Welcome to the tampio wiki!
+Jokseenkin kattava käyttöohje.
+
+* [Komennot](./Käyttö)
+* [Kielioppia (syntaksin rakenne yleisesti)](./Yleistä-tampion-kieliopista)
+* [Kielioppia (käytännön semantiikkaa)](./Tiedostoformaatti)
