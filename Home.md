@@ -1,5 +1,5 @@
 Jokseenkin kattava käyttöohje.
 
-* [Komennot](./Käyttö)
+* [Komentorivikäyttö](./Käyttö)
 * [Kielioppia (syntaksin rakenne yleisesti)](./Yleistä-tampion-kieliopista)
 * [Kielioppia (käytännön semantiikkaa)](./Tiedostoformaatti)
