@@ -32,6 +32,8 @@ Komennolla Tampio aukeaa palvelintilassa ja verkkosivun osoite tulostetaan konso
 
  Tällä hetkellä tiedosto luodaan aina tallentaessa kokonaan uudestaan, eli omat muotoilut ja kommentit menetetään silloin.
 
+Kenttien välillä voi hyppiä omien mieltymysten mukaan joko nuoli-, ASDW- tai HJKL-näppäimillä.
+
 Toinen vähemmän kätevä vaihtoehto on käyttää `-b`-lippua, jolloin tulostetiedoston kenttiin voi täyttää talousarvion tiedot. **Näytä**-napista saa auki tekstikentän, josta valmiin talousarvio-osion voi kopioida.
 
 ```bash
