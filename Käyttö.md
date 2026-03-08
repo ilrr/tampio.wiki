@@ -16,6 +16,8 @@ tampio kirjanpito2000.tamp talousarvio2000.tamp kirjanpito1999.tamp -o tilinpä�
 
 Vertailutiedot näkyvät raportissa käänteisessä järjestyksessä kuin komennossa.
 
+Pelkän taseen ja tuloslaskelman voi luoda `--tt`-lipulla.
+
 Raportin värimaailma on kaunis luonnonläheisen ruskea.
 
 ## Talousarvio
