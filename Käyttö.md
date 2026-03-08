@@ -28,7 +28,7 @@ Talousarvion luontiin voi käyttää apuna Tampion talousarviotyökalua. Työkal
 tampio kirjanpito2000.tamp talousarvio2000.tamp -B talousarvio2001.tamp
 ```
 
-Komennolla Tampio aukeaa palvelintilassa ja verkkosivun osoite tulostetaan konsoliin. Sivun voi avata selaimessa.
+Komennolla Tampio aukeaa palvelintilassa ja verkkosivun osoite tulostetaan konsoliin. Sivun voi avata selaimessa. Portin voi määrittää `--port`-argumentilla, oletuksena käytetään porttia 3995.
 
  Sivulla voi täyttää talousarvion summia syötteen kirjanpitoja hyödyntäen ja tallentaa ne `-B`-argumentin tiedostoon **Tallenna**-napilla. Jos tiedostoa ei ole olemassa se luodaan tallentamisen yhteydessä. Tällöin tulee huolehtia, että kyseisen tiedostopolun kansio on olemassa. Jos tiedosto on jo olemassa, esitäytetään sen tiedot työkaluun. Jos tiedostoa muokkaa tekstieditorissa, sen tiedot voi päivittää työkaluun lataamalla sivun uudestaan.
 
